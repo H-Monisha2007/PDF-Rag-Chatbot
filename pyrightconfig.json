@@ -1,0 +1,13 @@
+{
+    "pythonVersion": "3.9",
+    "pythonPlatform": "Windows",
+    "reportMissingModuleSource": false,
+    "reportMissingImports": false,
+    "reportMissingTypeStubs": false,
+    "typeCheckingMode": "off",
+    "exclude": [
+        "venv",
+        "__pycache__",
+        "chroma_db"
+    ]
+}
